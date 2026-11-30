@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Welcome to Whistling Hilltop Homestead.">
     <title>{{ page.title }} | {{ site.name }}</title>
+    {% if page.url == '/' %}
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ site.name | escape }}">
+    <meta property="og:description" content="Welcome to Whistling Hilltop Homestead.">
+    <meta property="og:url" content="{{ '/' | absolute_url }}">
+    <meta property="og:image" content="{{ page.image | absolute_url }}">
+    <meta property="og:image:alt" content="Welcome to Whistling Hilltop Homestead">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ site.name | escape }}">
+    <meta name="twitter:description" content="Welcome to Whistling Hilltop Homestead.">
+    <meta name="twitter:image" content="{{ page.image | absolute_url }}">
+    <meta name="twitter:image:alt" content="Welcome to Whistling Hilltop Homestead">
+    {% endif %}
     <link rel="icon" type="image/svg+xml" href="{{ '/images/sprout.svg' | relative_url }}">
     <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}?v=20261109f">
     <style>

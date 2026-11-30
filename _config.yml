@@ -1,6 +1,7 @@
 # Jekyll site settings for Whistling Hilltop Homestead.
 # Change the name below to change the site name displayed in the shared header and page titles.
 name: Whistling Hilltop Homestead
+url: https://atarren.github.io
 # GitHub Pages project-site path, used by the relative_url filter for images and assets.
 baseurl: /whistlinghilltophomestead
 # Markdown processor used by Jekyll for posts and pages.

@@ -8,6 +8,7 @@ A small Jekyll website hosted with GitHub Pages. The pages use a simple shared l
 | --- | --- | --- |
 | Homepage headline, welcome text, About section, and Journal teaser | `index.html` | Edit the visible text inside the corresponding HTML tags. Comments in the file label each section. |
 | Browser tab title for the homepage | `index.html` | Change `title: Welcome` in the YAML block at the very top. |
+| Homepage photo and social preview image | `index.html` | Change `image` in the YAML block to the path of the new photo. |
 | Site name and journal post URL pattern | `_config.yml` | Change `name` for the site name. `permalink` controls URLs for Jekyll posts. |
 | Header links and footer text, shown on every page | `_layouts/default.html` | Edit the navigation list or footer paragraph. Keep the `id` fragments (`#homestead`, `#journal`) in sync with matching section IDs in `index.html`. |
 | Page description for search engines | `_layouts/default.html` | Edit the `meta name="description"` content. |
