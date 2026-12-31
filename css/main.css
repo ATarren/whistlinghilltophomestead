@@ -334,6 +334,13 @@ h2 {
   margin: 0;
 }
 
+/* In-post headings are one-third smaller than the page title size. */
+.postcard-copy h2 {
+  margin: 28px 0 10px;
+  font-size: clamp(1.47rem, 2.67vw, 2rem);
+  line-height: 1.1;
+}
+
 .contact-section {
   min-width: 0;
   margin-top: 8px;
