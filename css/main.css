@@ -274,6 +274,10 @@ h2 {
   text-align: center;
 }
 
+.growing-list-section h2 {
+  color: var(--sage);
+}
+
 .growing-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -285,8 +289,9 @@ h2 {
 }
 
 .growing-list li {
-  color: var(--muted);
-  font-size: 1.04rem;
+  color: var(--sage);
+  font-family: 'Forest Home Serif', Georgia, serif;
+  font-size: 1.1rem;
   line-height: 1.8;
 }
 
