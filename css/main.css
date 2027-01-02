@@ -206,8 +206,11 @@ h2 {
 .button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
-  padding: 12px 18px;
+  padding: 12px calc(18px - .08em) 12px 18px;
+  line-height: 1;
+  text-align: center;
   border: 1px solid var(--sage-deep);
   border-radius: 999px;
   color: var(--sage-deep);
@@ -304,6 +307,15 @@ h2 {
   background: rgba(255, 255, 255, 0.12);
 }
 
+.photo-section .section-copy > .button {
+  display: flex;
+  width: fit-content;
+}
+
+.photo-section .section-copy > p:last-of-type {
+  margin-bottom: 20px;
+}
+
 .journal-section::after {
   content: "";
   position: absolute;
@@ -314,11 +326,9 @@ h2 {
   border: 1px solid var(--sage);
   border-radius: 2px;
   background-color: var(--paper);
-  background-image:
-    linear-gradient(155deg, transparent 47%, var(--sage) 48%, var(--sage) 50%, transparent 51%),
-    linear-gradient(25deg, transparent 48%, var(--sage) 49%, var(--sage) 51%, transparent 52%);
-  background-size: 26px 15px, 26px 15px;
-  background-position: center 18px, center 25px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 48'%3E%3Cg fill='none' stroke='%234f9a3f' stroke-opacity='.55' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M21 38V25'/%3E%3C/g%3E%3Cg fill='%234f9a3f' fill-opacity='.5'%3E%3Cpath d='M21 27C21 19 15 15 9 16C9 23 14 28 21 27Z'/%3E%3Cpath d='M21 24C21 16 26 12 33 13C33 20 28 25 21 24Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 34px 40px;
+  background-position: center;
   background-repeat: no-repeat;
 }
 
